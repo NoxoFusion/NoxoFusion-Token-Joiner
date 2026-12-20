@@ -1,0 +1,9 @@
+curl_cffi>=0.11
+httpx[socks]
+camoufox[geoip]
+websocket-client
+requests
+browserforge
+cloakbrowser
+rich
+beautifulsoup4

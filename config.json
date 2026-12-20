@@ -1,0 +1,35 @@
+{
+    "token_filling": true,
+    "rotate_mode": true,
+    "max_fails_per_token": 5,
+    "join_mode": "curl_cffi",
+    "env_cache": {
+        "max_size": 50,
+        "ttl_seconds": 1800,
+        "max_joins_per_env": 8,
+        "startup_concurrency": 5,
+        "monitor_interval": 30
+    },
+    "solver": {
+        "ai_service": "groq",
+        "ai_api_key": "",
+        "max_concurrent_captchas": 3,
+        "browser_engine": "cloakbrowser"
+    },
+    "nickname": {
+        "enabled": false,
+        "value": "{random}"
+    },
+    "timeout": 30,
+    "delay": {
+        "enabled": true,
+        "min": 60,
+        "max": 90,
+        "rest_interval": 5,
+        "rest_min": 300,
+        "rest_max": 600,
+        "extended_interval": 3,
+        "extended_min": 120,
+        "extended_max": 180
+    }
+}
